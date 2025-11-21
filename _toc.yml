@@ -1,6 +1,6 @@
 version: 2
 format: jb-book
-root: README
+root: pages/intro
 
 sections:
   - file: pages/methodology
