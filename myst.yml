@@ -1,0 +1,10 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 536a3fff-ca8d-406e-a3c8-5b93bbe7f9eb
+  title: SOPG - Tarea 1
+  description: Secuenciación y Ómicas de Próxima Generación - Tarea 1
+  authors: [ "Viktor P." ]
+  github: https://github.com/porvik/sopg_1
+site:
+  template: book-theme

@@ -1,0 +1,9 @@
+model_1:
+    specie: Neisseria gonorrhoeae
+    file: neisseria_gonorrhoeae.pdb
+    af_ref: AF-B4RQW2-F1-model_v6
+
+model_2:
+    specie: Aeromonas allosaccharophila
+    file: aeromonas_allosaccharophila.pdb
+    af_ref: AF-A4SHU9-F1-model_v6

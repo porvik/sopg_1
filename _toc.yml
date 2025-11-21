@@ -1,0 +1,9 @@
+version: 2
+format: jb-book
+root: README
+
+sections:
+  - file: pages/methodology
+  - file: pages/workflow
+  - file: pages/analysis
+  - file: pages/conclusiones
