@@ -86,7 +86,7 @@ WP_009855884.1<br />
 WDO02313.1
 ```
 
-## COBALT
+## Multi-alineamiento - COBALT
 Con la herramienta [COBALT](https://www.ncbi.nlm.nih.gov/tools/cobalt/cobalt.cgi) y la lista de especies seleccionadas a partir de la búsqueda filogenética, llevamos a cabo un alineamiento múltiple para comparar las secuencias de RpoB entre organismos pertenecientes a distintos niveles evolutivos. Este procedimiento permite identificar patrones de conservación, variación específica por linaje y regiones estructurales clave compartidas entre especies, proporcionando un marco comparativo robusto para interpretar la evolución funcional de la proteína.
 
 Salidas de este paso son:
@@ -149,7 +149,7 @@ En formato FASTA [SS_aligned_ss_seq.fasta](../data/SS_aligned_ss_seq.fasta)
 ```
 
 ## Dominios Proteicos
-Como paso final, se analiza la secuencia proteica mediante [PROSITE](https://prosite.expasy.org/) con el fin de identificar motivos y dominios funcionales característicos de RpoB. A partir de esta anotación se construye una secuencia de dominios que asigna, residuo a residuo, el dominio al que pertenece cada tramo de la proteína, proporcionando una visión lineal y segmentada de su organización estructural. Esta información se integra después con los resultados del alineamiento múltiple obtenido con COBALT, la secuencia de estructura secundaria generada en PyMOL y la anotación exhaustiva de dominios ofrecida por [InterPro](https://www.ebi.ac.uk/interpro/. La combinación de estas tres fuentes (evolutiva, estructural y funcional) permite establecer de manera precisa la correspondencia entre regiones conservadas, elementos estructurales y dominios definidos, facilitando así una interpretación más completa de la arquitectura y evolución de la subunidad β de la ARN polimerasa.
+Como paso final, se analiza la secuencia proteica mediante [PROSITE](https://prosite.expasy.org/) con el fin de identificar motivos y dominios funcionales característicos de RpoB. A partir de esta anotación se construye una secuencia de dominios que asigna, residuo a residuo, el dominio al que pertenece cada tramo de la proteína, proporcionando una visión lineal y segmentada de su organización estructural. Esta información se integra después con los resultados del alineamiento múltiple obtenido con COBALT, la secuencia de estructura secundaria generada en PyMOL y la anotación exhaustiva de dominios ofrecida por [InterPro](https://www.ebi.ac.uk/interpro/). La combinación de estas tres fuentes (evolutiva, estructural y funcional) permite establecer de manera precisa la correspondencia entre regiones conservadas, elementos estructurales y dominios definidos, facilitando así una interpretación más completa de la arquitectura y evolución de la subunidad β de la ARN polimerasa.
 
 1. Con el filtro *“Exclude motifs with a high probability of occurrence from the scan”* se obtuvo un único resultado: **[PS01166](https://prosite.expasy.org/cgi-bin/prosite/nicedoc.pl?PS01166)**, cuyo motivo es `GDKMAGRHGNKGV`. Este motivo aparece conservado en todas las especies pertenecientes a la clase **Betaproteobacteria**, lo que respalda su papel funcional estable dentro de la subunidad β de la ARN polimerasa.
 2. A continuación, la **secuencia proteica de interes** se analizó en **InterPro**, identificándose los dominios proteicos asociados a RpoB a partir de anotaciones estructurales y funcionales integradas en la base de datos.

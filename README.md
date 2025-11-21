@@ -153,7 +153,7 @@ Salidas de este paso son:
 * Secuencia de dominios proteicos alineada en formato FASTA [PROTDOM_mod_prot_seq.fasta](./data/PROTDOM_mod_prot_seq.fasta)
 
 ## Analisis de Conservacion Comparativa
-En Jalview se importan simultáneamente las secuencias obtenidas del alineamiento múltiple junto con la secuencia de estructura secundaria y la secuencia de dominios proteicos previamente generadas. Al estar todas ellas alineadas posición a posición, la herramienta permite inspeccionar cómo se distribuyen los elementos estructurales y funcionales sobre las regiones conservadas y variables de la proteína. Esto facilita detectar correspondencias entre motivos estructurales, límites de dominios y patrones evolutivos, proporcionando una visión integrada de la conservación y de la organización modular de la subunidad β.
+En [Jalview](https://www.jalview.org/) se importan simultáneamente las secuencias obtenidas del alineamiento múltiple junto con la secuencia de estructura secundaria y la secuencia de dominios proteicos previamente generadas. Al estar todas ellas alineadas posición a posición, la herramienta permite inspeccionar cómo se distribuyen los elementos estructurales y funcionales sobre las regiones conservadas y variables de la proteína. Esto facilita detectar correspondencias entre motivos estructurales, límites de dominios y patrones evolutivos, proporcionando una visión integrada de la conservación y de la organización modular de la subunidad β.
 
 # Análisis y Resultados
 
